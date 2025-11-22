@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Loan EMI Planner</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Loan EMI Planner</h1>
+      <p class="subtitle">Calculate monthly EMI, total interest and see amortization schedule.</p>
+    </header>
+
+    <section class="card input-card">
+      <label>
+        Loan amount (principal)
+        <input id="principal" type="number" min="0" step="0.01" placeholder="e.g. 500000" />
+      </label>
+
+      <label>
+        Annual interest rate (%)
+        <input id="annualRate" type="number" min="0" step="0.01" placeholder="e.g. 7.5" />
+      </label>
+
+      <label>
+        Tenure
+        <div class="grid">
+          <input id="tenureYears" type="number" min="0" step="1" placeholder="Years" />
+          <input id="tenureMonths" type="number" min="0" max="11" step="1" placeholder="Months" />
+        </div>
+      </label>
+
+      <div class="actions">
+        <button id="calcBtn" class="btn primary">Calculate EMI</button>
+        <button id="clearBtn" class="btn">Clear</button>
+        <button id="downloadBtn" class="btn" disabled>Download CSV</button>
+      </div>
+    </section>
+
+    <section id="results" class="card results-card hidden">
+      <div class="summary">
+        <div><strong>Monthly EMI</strong><div id="emi">—</div></div>
+        <div><strong>Total Payment</strong><div id="totalPayment">—</div></div>
+        <div><strong>Total Interest</strong><div id="totalInterest">—</div></div>
+      </div>
+
+      <h3>Amortization schedule</h3>
+      <div class="table-wrap">
+        <table id="schedule">
+          <thead>
+            <tr><th>#</th><th>Payment</th><th>Principal</th><th>Interest</th><th>Remaining</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <small>Built for internship/project — simple EMI calculator</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

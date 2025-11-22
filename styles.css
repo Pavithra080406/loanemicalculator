@@ -1,0 +1,94 @@
+:root{
+  --bg:#f6f7fb;
+  --card:#fff;
+  --accent:#e74686;
+  --muted:#6b7280;
+  --surface:#f0f2f6;
+  --glass: rgba(0,0,0,0.03);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:#111827;
+  -webkit-font-smoothing:antialiased;
+}
+
+.container{
+  max-width:980px;
+  margin:32px auto;
+  padding:20px;
+}
+
+header{
+  text-align:left;
+  margin-bottom:18px;
+}
+h1{margin:0;font-size:28px}
+.subtitle{margin:6px 0 0;color:var(--muted)}
+
+.card{
+  background:var(--card);
+  border-radius:10px;
+  padding:18px;
+  box-shadow:0 6px 18px rgba(13,17,25,0.06);
+  margin-bottom:16px;
+}
+
+.input-card label{
+  display:block;
+  margin-bottom:12px;
+  font-size:14px;
+  color:var(--muted);
+}
+.input-card input{
+  width:100%;
+  padding:10px 12px;
+  margin-top:6px;
+  border-radius:8px;
+  border:1px solid #e6e9ef;
+  font-size:15px;
+}
+
+.grid{display:flex;gap:8px}
+.grid input{flex:1}
+
+.actions{
+  display:flex;
+  gap:10px;
+  margin-top:8px;
+  align-items:center;
+}
+.btn{
+  padding:10px 14px;
+  border-radius:8px;
+  border:1px solid transparent;
+  cursor:pointer;
+  background:transparent;
+}
+.btn.primary{
+  background:linear-gradient(90deg,#ff6fa5,#e64b7b);
+  color:#fff;
+  border:0;
+}
+.btn:disabled{opacity:0.6;cursor:not-allowed}
+
+.results-card .summary{
+  display:flex;
+  gap:12px;
+  justify-content:space-between;
+  margin-bottom:12px;
+}
+.results-card .summary > div{flex:1;background:var(--surface);padding:12px;border-radius:8px;text-align:center}
+.results-card .summary strong{display:block;color:var(--muted);font-size:13px}
+.results-card .summary div div{font-weight:700;font-size:18px;margin-top:8px}
+
+.table-wrap{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:8px;border-bottom:1px solid #eee;text-align:right}
+th{text-align:right;color:var(--muted)}
+th:first-child,td:first-child{text-align:center}
+.hidden{display:none}
+footer{margin-top:18px;text-align:center;color:var(--muted)}
